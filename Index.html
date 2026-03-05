@@ -1,0 +1,3659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanctuary Healing Hub — A Bespoke Approach to Total Life Transformation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sage: #2D5A4A;
+            --sage-mid: #3D7A62;
+            --sage-light: #72BFA0;
+            --sage-pale: #C8DDD6;
+            --sage-mist: #EBF3F0;
+            --cream: #F7F3EE;
+            --warm: #FDFAF6;
+            --charcoal: #1A1A18;
+            --ink: #2C2C2A;
+            --muted: #6B7068;
+            --gold: #B8986A;
+            --gold-light: #D4B896;
+            --gold-pale: #F2E8D8;
+            --rust: #E08870;
+            --blue-bio: #7AAEC8;
+            --purple-psy: #AA88C0;
+            --teal-body: #60B8A8;
+        }
+
+        *, *::before, *::after { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            -webkit-tap-highlight-color: transparent; 
+        }
+        
+        html { 
+            scroll-behavior: smooth; 
+            font-size: 16px; 
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--warm);
+            color: var(--charcoal);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Grain Overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 1000;
+            opacity: 0.15;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 24px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(180deg, rgba(253,250,246,0.95) 0%, transparent 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            letter-spacing: 0.08em;
+            color: var(--sage);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 12px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--muted);
+            text-decoration: none;
+            font-weight: 300;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--sage);
+        }
+
+        /* Hero Section - Split Layout from Image 1 */
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 45% 55%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 120px 64px 80px;
+            background: var(--cream);
+            position: relative;
+        }
+
+        .hero-text::before {
+            content: '';
+            position: absolute;
+            bottom: 40px;
+            left: 64px;
+            width: 60px;
+            height: 1px;
+            background: var(--sage-pale);
+        }
+
+        .hero-eyebrow {
+            font-size: 11px;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 32px;
+            font-weight: 400;
+        }
+
+        .hero-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(42px, 5vw, 72px);
+            font-weight: 400;
+            line-height: 1.1;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        .hero-subtitle {
+            font-size: 15px;
+            font-weight: 300;
+            color: var(--muted);
+            max-width: 420px;
+            line-height: 1.9;
+            margin-bottom: 40px;
+        }
+
+        .hero-author {
+            font-size: 13px;
+            color: var(--muted);
+            font-weight: 300;
+        }
+
+        .hero-author strong {
+            color: var(--charcoal);
+            font-weight: 400;
+        }
+
+        .hero-visual {
+            position: relative;
+            background: linear-gradient(135deg, var(--sage-mist) 0%, var(--sage-pale) 100%);
+            overflow: hidden;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+            filter: saturate(0.9) contrast(1.05);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, var(--cream) 0%, transparent 15%, transparent 85%, rgba(45,90,74,0.1) 100%);
+            pointer-events: none;
+        }
+
+        /* Decorative Elements */
+        .leaf-decoration {
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            width: 180px;
+            height: 180px;
+            opacity: 0.08;
+            pointer-events: none;
+        }
+
+        .lotus-icon {
+            position: absolute;
+            bottom: 60px;
+            right: 60px;
+            width: 40px;
+            height: 40px;
+            opacity: 0.15;
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-eyebrow {
+            font-size: 11px;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(32px, 4vw, 52px);
+            font-weight: 400;
+            color: var(--charcoal);
+            line-height: 1.2;
+        }
+
+        .section-title em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        /* The Problem - Broken Healthcare */
+        .problem-section {
+            background: var(--warm);
+            padding: 100px 0;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2px;
+            background: var(--sage-pale);
+            margin-top: 60px;
+        }
+
+        .problem-card {
+            background: var(--warm);
+            padding: 48px 36px;
+            text-align: center;
+            position: relative;
+            transition: background 0.4s ease;
+        }
+
+        .problem-card:hover {
+            background: var(--cream);
+        }
+
+        .problem-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 24px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--sage);
+        }
+
+        .problem-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 500;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .problem-card p {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .problem-quote {
+            text-align: center;
+            margin-top: 60px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-style: italic;
+            color: var(--sage);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* The Solution - Ecosystem */
+        .ecosystem-section {
+            background: linear-gradient(180deg, var(--sage) 0%, var(--sage-mid) 100%);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ecosystem-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(184,152,106,0.15) 0%, transparent 60%);
+        }
+
+        .ecosystem-section .section-title {
+            color: var(--cream);
+        }
+
+        .ecosystem-section .section-title em {
+            color: var(--gold-light);
+        }
+
+        .ecosystem-section .section-eyebrow {
+            color: var(--gold-light);
+        }
+
+        .ecosystem-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            font-style: italic;
+            line-height: 1.5;
+            max-width: 700px;
+            margin: 0 auto 60px;
+            text-align: center;
+            color: var(--sage-pale);
+        }
+
+        .ecosystem-diagram {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
+        }
+
+        .ecosystem-center {
+            width: 200px;
+            height: 200px;
+            background: var(--charcoal);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border: 2px solid var(--gold);
+            position: relative;
+        }
+
+        .ecosystem-center::before {
+            content: '';
+            position: absolute;
+            inset: -20px;
+            border: 1px solid rgba(200, 221, 214, 0.2);
+            border-radius: 50%;
+        }
+
+        .ecosystem-center span {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .ecosystem-center strong {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--cream);
+        }
+
+        .ecosystem-orbit {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .orbit-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: rgba(253, 250, 246, 0.08);
+            border: 1px solid rgba(200, 221, 214, 0.2);
+            padding: 20px 28px;
+            border-radius: 40px;
+            backdrop-filter: blur(8px);
+        }
+
+        .orbit-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .orbit-text {
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage-pale);
+        }
+
+        /* Measurement Section */
+        .measure-section {
+            background: var(--cream);
+        }
+
+        .measure-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2px;
+            background: var(--sage-pale);
+            margin-top: 60px;
+        }
+
+        .measure-card {
+            background: var(--warm);
+            padding: 48px;
+            display: flex;
+            gap: 32px;
+            transition: background 0.4s ease;
+        }
+
+        .measure-card:hover {
+            background: var(--cream);
+        }
+
+        .measure-icon {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .measure-content h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 20px;
+        }
+
+        .measure-list {
+            list-style: none;
+        }
+
+        .measure-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            border-bottom: 1px solid var(--sage-mist);
+        }
+
+        .measure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .measure-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Iceberg Section */
+        .iceberg-section {
+            background: linear-gradient(180deg, var(--warm) 0%, var(--sage-mist) 100%);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iceberg-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .iceberg-visual {
+            position: relative;
+            height: 500px;
+        }
+
+        .iceberg-svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .iceberg-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .iceberg-content h2 em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        .iceberg-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--sage);
+            line-height: 1.6;
+            margin-bottom: 48px;
+            padding-left: 24px;
+            border-left: 2px solid var(--gold);
+        }
+
+        .iceberg-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .iceberg-list h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .iceberg-list ul {
+            list-style: none;
+        }
+
+        .iceberg-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 10px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .iceberg-list.traditional li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--rust);
+        }
+
+        .iceberg-list.audit li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Roadmap Section */
+        .roadmap-section {
+            background: var(--warm);
+            padding: 120px 0;
+        }
+
+        .roadmap-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px(8px);
+        }
+
+        .orbit-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .orbit-text {
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage-pale);
+        }
+
+        /* Measurement Section */
+        .measure-section {
+            background: var(--cream);
+        }
+
+        .measure-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2px;
+            background: var(--sage-pale);
+            margin-top: 60px;
+        }
+
+        .measure-card {
+            background: var(--warm);
+            padding: 48px;
+            display: flex;
+            gap: 32px;
+            transition: background 0.4s ease;
+        }
+
+        .measure-card:hover {
+            background: var(--cream);
+        }
+
+        .measure-icon {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .measure-content h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 20px;
+        }
+
+        .measure-list {
+            list-style: none;
+        }
+
+        .measure-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            border-bottom: 1px solid var(--sage-mist);
+        }
+
+        .measure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .measure-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Iceberg Section */
+        .iceberg-section {
+            background: linear-gradient(180deg, var(--warm) 0%, var(--sage-mist) 100%);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iceberg-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .iceberg-visual {
+            position: relative;
+            height: 500px;
+        }
+
+        .iceberg-svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .iceberg-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .iceberg-content h2 em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        .iceberg-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--sage);
+            line-height: 1.6;
+            margin-bottom: 48px;
+            padding-left: 24px;
+            border-left: 2px solid var(--gold);
+        }
+
+        .iceberg-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .iceberg-list h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .iceberg-list ul {
+            list-style: none;
+        }
+
+        .iceberg-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 10px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .iceberg-list.traditional li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--rust);
+        }
+
+        .iceberg-list.audit li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Roadmap Section */
+        .roadmap-section {
+            background: var(--warm);
+            padding: 120px 0;
+        }
+
+        .roadmap-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            margin-top: 80px;
+            position: relative;
+        }
+
+        .roadmap-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--sage-pale), transparent);
+            z-index: 0;
+        }
+
+        .roadmap-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-circle {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background: var(--cream);
+            border: 2px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--sage);
+            transition: all 0.4s ease;
+        }
+
+        .roadmap-step:hover .step-circle {
+            background: var(--sage);
+            border-color: var(--sage);
+            color: var(--cream);
+        }
+
+        .step-number {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .step-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+
+        /* Pillars Section */
+        .pillars-section {
+            background: var(--sage);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .pillars-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(184,152,106,0.1) 0%, transparent 60%);
+        }
+
+        .pillars-section .section-title {
+            color: var(--cream);
+        }
+
+        .pillars-section .section-title em {
+            color: var(--gold-light);
+        }
+
+        .pillars-section .section-eyebrow {
+            color: var(--gold-light);
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            background: rgba(200, 221, 214, 0.2);
+            margin-top: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .pillar-card {
+            background: rgba(253, 250, 246, 0.05);
+            padding: 48px 32px;
+            transition: all 0.4s ease;
+            border-top: 3px solid transparent;
+        }
+
+        .pillar-card:hover {
+            background: rgba(253, 250, 246, 0.1);
+            border-top-color: var(--gold);
+        }
+
+        .pillar-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.2);
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .pillar-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--cream);
+            margin-bottom: 16px;
+        }
+
+        .pillar-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--sage-pale);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .pillar-features {
+            list-style: none;
+        }
+
+        .pillar-features li {
+            font-size: 13px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.8);
+            padding: 6px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .pillar-features li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+
+        /* Healing Board Section */
+        .board-section {
+            background: var(--cream);
+            padding: 120px 0;
+        }
+
+        .board-diagram {
+            max-width: 600px;
+            margin: 60px auto;
+            position: relative;
+        }
+
+        .board-center {
+            width: 180px;
+            height: 180px;
+            background: var(--sage);
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+           (8px);
+        }
+
+        .orbit-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .orbit-text {
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage-pale);
+        }
+
+        /* Measurement Section */
+        .measure-section {
+            background: var(--cream);
+        }
+
+        .measure-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2px;
+            background: var(--sage-pale);
+            margin-top: 60px;
+        }
+
+        .measure-card {
+            background: var(--warm);
+            padding: 48px;
+            display: flex;
+            gap: 32px;
+            transition: background 0.4s ease;
+        }
+
+        .measure-card:hover {
+            background: var(--cream);
+        }
+
+        .measure-icon {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .measure-content h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 20px;
+        }
+
+        .measure-list {
+            list-style: none;
+        }
+
+        .measure-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            border-bottom: 1px solid var(--sage-mist);
+        }
+
+        .measure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .measure-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Iceberg Section */
+        .iceberg-section {
+            background: linear-gradient(180deg, var(--warm) 0%, var(--sage-mist) 100%);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iceberg-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .iceberg-visual {
+            position: relative;
+            height: 500px;
+        }
+
+        .iceberg-svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .iceberg-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .iceberg-content h2 em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        .iceberg-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--sage);
+            line-height: 1.6;
+            margin-bottom: 48px;
+            padding-left: 24px;
+            border-left: 2px solid var(--gold);
+        }
+
+        .iceberg-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .iceberg-list h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .iceberg-list ul {
+            list-style: none;
+        }
+
+        .iceberg-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 10px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .iceberg-list.traditional li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--rust);
+        }
+
+        .iceberg-list.audit li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Roadmap Section */
+        .roadmap-section {
+            background: var(--warm);
+            padding: 120px 0;
+        }
+
+        .roadmap-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            margin-top: 80px;
+            position: relative;
+        }
+
+        .roadmap-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--sage-pale), transparent);
+            z-index: 0;
+        }
+
+        .roadmap-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-circle {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background: var(--cream);
+            border: 2px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--sage);
+            transition: all 0.4s ease;
+        }
+
+        .roadmap-step:hover .step-circle {
+            background: var(--sage);
+            border-color: var(--sage);
+            color: var(--cream);
+        }
+
+        .step-number {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .step-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+
+        /* Pillars Section */
+        .pillars-section {
+            background: var(--sage);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .pillars-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(184,152,106,0.1) 0%, transparent 60%);
+        }
+
+        .pillars-section .section-title {
+            color: var(--cream);
+        }
+
+        .pillars-section .section-title em {
+            color: var(--gold-light);
+        }
+
+        .pillars-section .section-eyebrow {
+            color: var(--gold-light);
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            background: rgba(200, 221, 214, 0.2);
+            margin-top: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .pillar-card {
+            background: rgba(253, 250, 246, 0.05);
+            padding: 48px 32px;
+            transition: all 0.4s ease;
+            border-top: 3px solid transparent;
+        }
+
+        .pillar-card:hover {
+            background: rgba(253, 250, 246, 0.1);
+            border-top-color: var(--gold);
+        }
+
+        .pillar-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.2);
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .pillar-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--cream);
+            margin-bottom: 16px;
+        }
+
+        .pillar-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--sage-pale);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .pillar-features {
+            list-style: none;
+        }
+
+        .pillar-features li {
+            font-size: 13px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.8);
+            padding: 6px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .pillar-features li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+
+        /* Healing Board Section */
+        .board-section {
+            background: var(--cream);
+            padding: 120px 0;
+        }
+
+        .board-diagram {
+            max-width: 600px;
+            margin: 60px auto;
+            position: relative;
+        }
+
+        .board-center {
+            width: 180px;
+            height: 180px;
+            background: var(--sage);
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--cream);
+            position: relative;
+            z-index: 2;
+        }
+
+        .board-center span {
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .board-center strong {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .board-orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            height: 400px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+        }
+
+        .board-specialist {
+            position: absolute;
+            background: var(--warm);
+            border: 1px solid var(--sage-pale);
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 300;
+            color: var(--charcoal);
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+
+        .board-specialist:hover {
+            background: var(--sage);
+            color: var(--cream);
+            border-color: var(--sage);
+        }
+
+        .spec-1 { top: 0; left: 50%; transform: translate(-50%, -50%); }
+        .spec-2 { top: 25%; right: 0; transform: translate(50%, -50%); }
+        .spec-3 { bottom: 25%; right: 0; transform: translate(50%, 50%); }
+        .spec-4 { bottom: 0; left: 50%; transform: translate(-50%, 50%); }
+        .spec-5 { bottom: 25%; left: 0; transform: translate(-50%, 50%); }
+        .spec-6 { top: 25%; left: 0; transform: translate(-50%, -50%); }
+
+        .board-text {
+            text-align: center;
+            max-width: 600px;
+            margin: 60px auto 0;
+            font-size: 15px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        /* Environment Section */
+        .environment-section {
+            background: var(--warm);
+            padding: 100px 0;
+        }
+
+        .environment-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            margin-top: 60px;
+        }
+
+        .environment-card {
+            text-align: center;
+        }
+
+        .environment-visual {
+            height: 280px;
+            background: var(--sage-mist);
+            margin-bottom: 32px;
+            border-radius: 2px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .environment-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .environment-card:hover .environment-visual img {
+            transform: scale(1.05);
+        }
+
+        .environment-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 20px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--sage);
+        }
+
+        .environment-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .environment-card p {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--charcoal);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(45,90,74,0.3) 0%, transparent 65%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(36px, 4vw, 52px);
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 32px;
+        }
+
+        .contact-info h2 em {
+            font-style: italic;
+            color: var(--gold-light);
+        }
+
+        .contact-info p {
+            font-size: 15px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.7);
+            line-height: 1.9;
+            margin-bottom: 40px;
+            max-width: 440px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 14px;
+            font-weight:(8px);
+        }
+
+        .orbit-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .orbit-text {
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage-pale);
+        }
+
+        /* Measurement Section */
+        .measure-section {
+            background: var(--cream);
+        }
+
+        .measure-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2px;
+            background: var(--sage-pale);
+            margin-top: 60px;
+        }
+
+        .measure-card {
+            background: var(--warm);
+            padding: 48px;
+            display: flex;
+            gap: 32px;
+            transition: background 0.4s ease;
+        }
+
+        .measure-card:hover {
+            background: var(--cream);
+        }
+
+        .measure-icon {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .measure-content h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 20px;
+        }
+
+        .measure-list {
+            list-style: none;
+        }
+
+        .measure-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            border-bottom: 1px solid var(--sage-mist);
+        }
+
+        .measure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .measure-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Iceberg Section */
+        .iceberg-section {
+            background: linear-gradient(180deg, var(--warm) 0%, var(--sage-mist) 100%);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iceberg-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .iceberg-visual {
+            position: relative;
+            height: 500px;
+        }
+
+        .iceberg-svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .iceberg-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .iceberg-content h2 em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        .iceberg-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--sage);
+            line-height: 1.6;
+            margin-bottom: 48px;
+            padding-left: 24px;
+            border-left: 2px solid var(--gold);
+        }
+
+        .iceberg-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .iceberg-list h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .iceberg-list ul {
+            list-style: none;
+        }
+
+        .iceberg-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 10px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .iceberg-list.traditional li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--rust);
+        }
+
+        .iceberg-list.audit li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Roadmap Section */
+        .roadmap-section {
+            background: var(--warm);
+            padding: 120px 0;
+        }
+
+        .roadmap-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            margin-top: 80px;
+            position: relative;
+        }
+
+        .roadmap-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--sage-pale), transparent);
+            z-index: 0;
+        }
+
+        .roadmap-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-circle {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background: var(--cream);
+            border: 2px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--sage);
+            transition: all 0.4s ease;
+        }
+
+        .roadmap-step:hover .step-circle {
+            background: var(--sage);
+            border-color: var(--sage);
+            color: var(--cream);
+        }
+
+        .step-number {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .step-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+
+        /* Pillars Section */
+        .pillars-section {
+            background: var(--sage);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .pillars-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(184,152,106,0.1) 0%, transparent 60%);
+        }
+
+        .pillars-section .section-title {
+            color: var(--cream);
+        }
+
+        .pillars-section .section-title em {
+            color: var(--gold-light);
+        }
+
+        .pillars-section .section-eyebrow {
+            color: var(--gold-light);
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            background: rgba(200, 221, 214, 0.2);
+            margin-top: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .pillar-card {
+            background: rgba(253, 250, 246, 0.05);
+            padding: 48px 32px;
+            transition: all 0.4s ease;
+            border-top: 3px solid transparent;
+        }
+
+        .pillar-card:hover {
+            background: rgba(253, 250, 246, 0.1);
+            border-top-color: var(--gold);
+        }
+
+        .pillar-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.2);
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .pillar-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--cream);
+            margin-bottom: 16px;
+        }
+
+        .pillar-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--sage-pale);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .pillar-features {
+            list-style: none;
+        }
+
+        .pillar-features li {
+            font-size: 13px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.8);
+            padding: 6px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .pillar-features li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+
+        /* Healing Board Section */
+        .board-section {
+            background: var(--cream);
+            padding: 120px 0;
+        }
+
+        .board-diagram {
+            max-width: 600px;
+            margin: 60px auto;
+            position: relative;
+        }
+
+        .board-center {
+            width: 180px;
+            height: 180px;
+            background: var(--sage);
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--cream);
+            position: relative;
+            z-index: 2;
+        }
+
+        .board-center span {
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .board-center strong {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .board-orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            height: 400px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+        }
+
+        .board-specialist {
+            position: absolute;
+            background: var(--warm);
+            border: 1px solid var(--sage-pale);
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 300;
+            color: var(--charcoal);
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+
+        .board-specialist:hover {
+            background: var(--sage);
+            color: var(--cream);
+            border-color: var(--sage);
+        }
+
+        .spec-1 { top: 0; left: 50%; transform: translate(-50%, -50%); }
+        .spec-2 { top: 25%; right: 0; transform: translate(50%, -50%); }
+        .spec-3 { bottom: 25%; right: 0; transform: translate(50%, 50%); }
+        .spec-4 { bottom: 0; left: 50%; transform: translate(-50%, 50%); }
+        .spec-5 { bottom: 25%; left: 0; transform: translate(-50%, 50%); }
+        .spec-6 { top: 25%; left: 0; transform: translate(-50%, -50%); }
+
+        .board-text {
+            text-align: center;
+            max-width: 600px;
+            margin: 60px auto 0;
+            font-size: 15px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        /* Environment Section */
+        .environment-section {
+            background: var(--warm);
+            padding: 100px 0;
+        }
+
+        .environment-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            margin-top: 60px;
+        }
+
+        .environment-card {
+            text-align: center;
+        }
+
+        .environment-visual {
+            height: 280px;
+            background: var(--sage-mist);
+            margin-bottom: 32px;
+            border-radius: 2px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .environment-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .environment-card:hover .environment-visual img {
+            transform: scale(1.05);
+        }
+
+        .environment-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 20px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--sage);
+        }
+
+        .environment-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .environment-card p {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--charcoal);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(45,90,74,0.3) 0%, transparent 65%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(36px, 4vw, 52px);
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 32px;
+        }
+
+        .contact-info h2 em {
+            font-style: italic;
+            color: var(--gold-light);
+        }
+
+        .contact-info p {
+            font-size: 15px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.7);
+            line-height: 1.9;
+            margin-bottom: 40px;
+            max-width: 440px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--sage-pale);
+        }
+
+        .contact-item::before {
+            content: '';
+            width: 32px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .contact-form {
+            background: rgba(253, 250, 246, 0.04);
+            border: 1px solid rgba(200, 221, 214, 0.12);
+            padding: 48px;
+            border-radius: 2px;
+        }
+
+        .form-field {
+            margin-bottom: 28px;
+        }
+
+        .form-field label {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+        }
+
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(200, 221, 214, 0.2);
+            padding: 12px 0;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 300;
+            color: var(--cream);
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-field input::placeholder,
+        .form-field textarea::placeholder {
+            color: rgba(200, 221, 214, 0.3);
+        }
+
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+            border-bottom-color: var(--gold);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px 32px;
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: all 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+            z-index: 0;
+        }
+
+        .submit-btn:hover::before {
+            transform: scaleX(1);
+        }
+
+        .submit-btn:hover {
+            color: var(--charcoal);
+        }
+
+        .submit-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: #141412;
+            padding: 48px;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: var(--cream);
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+
+        .footer-tagline {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--muted);
+            font-weight: 300;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-visual {
+                min-height: 50vh;
+                order: -1;
+            }
+
+            .hero-text {
+                padding: 60px 32px;
+            }
+
+            .pillars-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .problem-grid,
+            .environment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .measure-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .iceberg-container {
+                grid-template-columns: 1fr;
+            }
+
+            .iceberg-visual {
+                height: 300px;
+                order: -1;
+            }
+
+            .roadmap-steps {
+                flex-direction: column;
+                gap: 60px;
+            }
+
+            .roadmap-steps::before {
+                display: none;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .board-orbit {
+                width: 300px;
+                height: 300px;
+            }
+
+            .board-specialist {
+                font-size: 10px;
+                padding: 8px 14px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .nav {
+                padding: 16px 24px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .section-inner {
+                padding: 0 24px;
+            }
+
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ecosystem-diagram {
+                flex-direction: column;
+            }
+
+            .iceberg-lists {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 32px 24px;
+            }
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="#" class="nav-logo">Sanctuary Healing Hub</a>
+        <ul class="nav-links">
+            <li><a href="#philosophy">Philosophy</a></li>
+            <li><a href="#assessment">Assessment</a></li>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <div class="hero-eyebrow">The Sanctuary Healing Hub</div>
+            <h1 class="hero-title">A Bespoke Approach to <em>Total Life Transformation</em></h1>
+            <p class="hero-subtitle">Where biological precision meets psychological depth. We don't treat symptoms—we restore entire ecosystems.</p>
+            <p class="hero-author">by <strong>Mark L. Lockwood</strong></p>
+            
+            <!-- Decorative leaf -->
+            <svg class="leaf-decoration" viewBox="0 0 100 100" fill="none">
+                <path d="M50 100 C50 100 20 80 10 50 C0 20 30 0 50 0 C70 0 100 20 90 50 C80 80 50 100 50 100 Z(8px);
+        }
+
+        .orbit-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .orbit-text {
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage-pale);
+        }
+
+        /* Measurement Section */
+        .measure-section {
+            background: var(--cream);
+        }
+
+        .measure-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2px;
+            background: var(--sage-pale);
+            margin-top: 60px;
+        }
+
+        .measure-card {
+            background: var(--warm);
+            padding: 48px;
+            display: flex;
+            gap: 32px;
+            transition: background 0.4s ease;
+        }
+
+        .measure-card:hover {
+            background: var(--cream);
+        }
+
+        .measure-icon {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .measure-content h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 20px;
+        }
+
+        .measure-list {
+            list-style: none;
+        }
+
+        .measure-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            border-bottom: 1px solid var(--sage-mist);
+        }
+
+        .measure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .measure-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Iceberg Section */
+        .iceberg-section {
+            background: linear-gradient(180deg, var(--warm) 0%, var(--sage-mist) 100%);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .iceberg-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .iceberg-visual {
+            position: relative;
+            height: 500px;
+        }
+
+        .iceberg-svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .iceberg-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .iceberg-content h2 em {
+            font-style: italic;
+            color: var(--sage);
+        }
+
+        .iceberg-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--sage);
+            line-height: 1.6;
+            margin-bottom: 48px;
+            padding-left: 24px;
+            border-left: 2px solid var(--gold);
+        }
+
+        .iceberg-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .iceberg-list h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .iceberg-list ul {
+            list-style: none;
+        }
+
+        .iceberg-list li {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            padding: 10px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .iceberg-list.traditional li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--rust);
+        }
+
+        .iceberg-list.audit li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--sage-light);
+        }
+
+        /* Roadmap Section */
+        .roadmap-section {
+            background: var(--warm);
+            padding: 120px 0;
+        }
+
+        .roadmap-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            margin-top: 80px;
+            position: relative;
+        }
+
+        .roadmap-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--sage-pale), transparent);
+            z-index: 0;
+        }
+
+        .roadmap-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-circle {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background: var(--cream);
+            border: 2px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--sage);
+            transition: all 0.4s ease;
+        }
+
+        .roadmap-step:hover .step-circle {
+            background: var(--sage);
+            border-color: var(--sage);
+            color: var(--cream);
+        }
+
+        .step-number {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .step-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+
+        /* Pillars Section */
+        .pillars-section {
+            background: var(--sage);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .pillars-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(184,152,106,0.1) 0%, transparent 60%);
+        }
+
+        .pillars-section .section-title {
+            color: var(--cream);
+        }
+
+        .pillars-section .section-title em {
+            color: var(--gold-light);
+        }
+
+        .pillars-section .section-eyebrow {
+            color: var(--gold-light);
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            background: rgba(200, 221, 214, 0.2);
+            margin-top: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .pillar-card {
+            background: rgba(253, 250, 246, 0.05);
+            padding: 48px 32px;
+            transition: all 0.4s ease;
+            border-top: 3px solid transparent;
+        }
+
+        .pillar-card:hover {
+            background: rgba(253, 250, 246, 0.1);
+            border-top-color: var(--gold);
+        }
+
+        .pillar-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.2);
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .pillar-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--cream);
+            margin-bottom: 16px;
+        }
+
+        .pillar-desc {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--sage-pale);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .pillar-features {
+            list-style: none;
+        }
+
+        .pillar-features li {
+            font-size: 13px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.8);
+            padding: 6px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .pillar-features li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+
+        /* Healing Board Section */
+        .board-section {
+            background: var(--cream);
+            padding: 120px 0;
+        }
+
+        .board-diagram {
+            max-width: 600px;
+            margin: 60px auto;
+            position: relative;
+        }
+
+        .board-center {
+            width: 180px;
+            height: 180px;
+            background: var(--sage);
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--cream);
+            position: relative;
+            z-index: 2;
+        }
+
+        .board-center span {
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .board-center strong {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .board-orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            height: 400px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+        }
+
+        .board-specialist {
+            position: absolute;
+            background: var(--warm);
+            border: 1px solid var(--sage-pale);
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 300;
+            color: var(--charcoal);
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+
+        .board-specialist:hover {
+            background: var(--sage);
+            color: var(--cream);
+            border-color: var(--sage);
+        }
+
+        .spec-1 { top: 0; left: 50%; transform: translate(-50%, -50%); }
+        .spec-2 { top: 25%; right: 0; transform: translate(50%, -50%); }
+        .spec-3 { bottom: 25%; right: 0; transform: translate(50%, 50%); }
+        .spec-4 { bottom: 0; left: 50%; transform: translate(-50%, 50%); }
+        .spec-5 { bottom: 25%; left: 0; transform: translate(-50%, 50%); }
+        .spec-6 { top: 25%; left: 0; transform: translate(-50%, -50%); }
+
+        .board-text {
+            text-align: center;
+            max-width: 600px;
+            margin: 60px auto 0;
+            font-size: 15px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        /* Environment Section */
+        .environment-section {
+            background: var(--warm);
+            padding: 100px 0;
+        }
+
+        .environment-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            margin-top: 60px;
+        }
+
+        .environment-card {
+            text-align: center;
+        }
+
+        .environment-visual {
+            height: 280px;
+            background: var(--sage-mist);
+            margin-bottom: 32px;
+            border-radius: 2px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .environment-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .environment-card:hover .environment-visual img {
+            transform: scale(1.05);
+        }
+
+        .environment-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 20px;
+            border: 1px solid var(--sage-pale);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--sage);
+        }
+
+        .environment-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .environment-card p {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--charcoal);
+            color: var(--cream);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(45,90,74,0.3) 0%, transparent 65%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(36px, 4vw, 52px);
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 32px;
+        }
+
+        .contact-info h2 em {
+            font-style: italic;
+            color: var(--gold-light);
+        }
+
+        .contact-info p {
+            font-size: 15px;
+            font-weight: 300;
+            color: rgba(200, 221, 214, 0.7);
+            line-height: 1.9;
+            margin-bottom: 40px;
+            max-width: 440px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--sage-pale);
+        }
+
+        .contact-item::before {
+            content: '';
+            width: 32px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .contact-form {
+            background: rgba(253, 250, 246, 0.04);
+            border: 1px solid rgba(200, 221, 214, 0.12);
+            padding: 48px;
+            border-radius: 2px;
+        }
+
+        .form-field {
+            margin-bottom: 28px;
+        }
+
+        .form-field label {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+        }
+
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(200, 221, 214, 0.2);
+            padding: 12px 0;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 300;
+            color: var(--cream);
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-field input::placeholder,
+        .form-field textarea::placeholder {
+            color: rgba(200, 221, 214, 0.3);
+        }
+
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+            border-bottom-color: var(--gold);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px 32px;
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: all 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+            z-index: 0;
+        }
+
+        .submit-btn:hover::before {
+            transform: scaleX(1);
+        }
+
+        .submit-btn:hover {
+            color: var(--charcoal);
+        }
+
+        .submit-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: #141412;
+            padding: 48px;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: var(--cream);
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+
+        .footer-tagline {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--muted);
+            font-weight: 300;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-visual {
+                min-height: 50vh;
+                order: -1;
+            }
+
+            .hero-text {
+                padding: 60px 32px;
+            }
+
+            .pillars-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .problem-grid,
+            .environment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .measure-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .iceberg-container {
+                grid-template-columns: 1fr;
+            }
+
+            .iceberg-visual {
+                height: 300px;
+                order: -1;
+            }
+
+            .roadmap-steps {
+                flex-direction: column;
+                gap: 60px;
+            }
+
+            .roadmap-steps::before {
+                display: none;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .board-orbit {
+                width: 300px;
+                height: 300px;
+            }
+
+            .board-specialist {
+                font-size: 10px;
+                padding: 8px 14px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .nav {
+                padding: 16px 24px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .section-inner {
+                padding: 0 24px;
+            }
+
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ecosystem-diagram {
+                flex-direction: column;
+            }
+
+            .iceberg-lists {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 32px 24px;
+            }
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="#" class="nav-logo">Sanctuary Healing Hub</a>
+        <ul class="nav-links">
+            <li><a href="#philosophy">Philosophy</a></li>
+            <li><a href="#assessment">Assessment</a></li>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <div class="hero-eyebrow">The Sanctuary Healing Hub</div>
+            <h1 class="hero-title">A Bespoke Approach to <em>Total Life Transformation</em></h1>
+            <p class="hero-subtitle">Where biological precision meets psychological depth. We don't treat symptoms—we restore entire ecosystems.</p>
+            <p class="hero-author">by <strong>Mark L. Lockwood</strong></p>
+            
+            <!-- Decorative leaf -->
+            <svg class="leaf-decoration" viewBox="0 0 100 100" fill="none">
+                <path d="M50 100 C50 100 20 80 10 50 C0 20 30 0 50 0 C70 0 100 20 90 50 C80 80 50 100 50 100 Z" fill="var(--sage)"/>
+            </svg>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-overlay"></div>
+            <!-- Using a nature image placeholder that matches the serene forest aesthetic -->
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=1200&auto=format&fit=crop&q=80" alt="Serene forest sanctuary" class="hero-image">
+            
+            <!-- Lotus decoration -->
+            <svg class="lotus-icon" viewBox="0 0 40 40" fill="none">
+                <path d="M20 5 C20 5 12 15 12 25 C12 32 16 38 20 38 C24 38 28 32 28 25 C28 15 20 5 20 5 Z" stroke="var(--sage)" stroke-width="1" fill="none"/>
+                <path d="M20 5 C20 5 8 18 8 28 C8 35 14 38 20 38" stroke="var(--sage)" stroke-width="1" fill="none"/>
+                <path d="M20 5 C20 5 32 18 32 28 C32 35 26 38 20 38" stroke="var(--sage)" stroke-width="1" fill="none"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- The Problem Section -->
+    <section class="problem-section" id="philosophy">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">The Current Reality</span>
+                <h2 class="section-title">Healthcare is <em>Broken by Design</em></h2>
+            </div>
+            
+            <div class="problem-grid reveal">
+                <div class="problem-card">
+                    <div class="problem-icon">⚕</div>
+                    <h3>The GP</h3>
+                    <p>Treats the symptom (blood pressure, fatigue) with no regard for the psychological roots.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">◉</div>
+                    <h3>The Therapist</h3>
+                    <p>Tries to treat the mind without knowing the biological drivers (cortisol, thyroid, B12).</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">✦</div>
+                    <h3>The Aesthetician</h3>
+                    <p>Treats the skin without addressing the metabolic wellness beneath.</p>
+                </div>
+            </div>
+            
+            <p class="problem-quote reveal">"You pay the price — in time, money, and results that never stick."</p>
+        </div>
+    </section>
+
+    <!-- The Ecosystem Solution -->
+    <section class="ecosystem-section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Our Philosophy</span>
+                <h2 class="section-title">One Ecosystem. <em>Every Dimension</em> of Your Health.</h2>
+            </div>
+            
+            <p class="ecosystem-quote reveal">"Healing is not just a conversation; it is a biological, neurological, and spiritual recalibration."</p>
+            
+            <div class="ecosystem-diagram reveal">
+                <div class="ecosystem-orbit">
+                    <div class="orbit-item">
+                        <div class="orbit-dot"></div>
+                        <span class="orbit-text">20+ Elite Consultants</span>
+                    </div>
+                    <div class="orbit-item">
+                        <div class="orbit-dot"></div>
+                        <span class="orbit-text">4 Integrated Pillars</span>
+                    </div>
+                </div>
+                
+                <div class="ecosystem-center">
+                    <span>Unified</span>
+                    <strong>Roadmap</strong>
+                </div>
+                
+                <div class="ecosystem-orbit">
+                    <div class="orbit-item">
+                        <div class="orbit-dot"></div>
+                        <span class="orbit-text">Zero Fragmentation</span>
+                    </div>
+                    <div class="orbit-item">
+                        <div class="orbit-dot"></div>
+                        <span class="orbit-text">Mayo Clinic Inspired</span>
+                    </div>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 60px; font-size: 14px; font-weight: 300; color: var(--sage-pale); max-width: 600px; margin-left: auto; margin-right: auto;">
+                An integrated model inspired by the Mayo Clinic's collaborative approach, uniquely adapted for South Africa's most discerning clients.
+            </p>
+        </div>
+    </section>
+
+    <!-- Measurement Section -->
+    <section class="measure-section" id="assessment">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Our Method</span>
+                <h2 class="section-title">We Don't Guess. <em>We Measure.</em></h2>
+            </div>
+            
+            <div class="measure-grid reveal">
+                <div class="measure-card">
+                    <div class="measure-icon" style="color: var(--sage);">⚗</div>
+                    <div class="measure-content">
+                        <h3>Biological Baseline</h3>
+                        <ul class="measure-list">
+                            <li>Functional blood panels</li>
+                            <li>Hormone mapping</li>
+                            <li>DNA analysis</li>
+                            <li>Bio-Quantum scanning</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="measure-card">
+                    <div class="measure-icon" style="color: var(--blue-bio);">◉</div>
+                    <div class="measure-content">
+                        <h3>Neurological Vitality</h3>
+                        <ul class="measure-list">
+                            <li>ADHD/burnout profiling</li>
+                            <li>Cognitive load assessments</li>
+                            <li>Sleep architecture mapping</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="measure-card">
+                    <div class="measure-icon" style="color: var(--purple-psy);">◎</div>
+                    <div class="measure-content">
+                        <h3>Psychological Screening</h3>
+                        <ul class="measure-list">
+                            <li>Validated diagnostic tools</li>
+                            <li>Depression & anxiety</li>
+                            <li>Trauma history mapping</li>
+                            <li>Attachment patterns</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="measure-card">
+                    <div class="measure-icon" style="color: var(--teal-body);">◈</div>
+                    <div class="measure-content">
+                        <h3>Lifestyle & Body Analysis</h3>
+                        <ul class="measure-list">
+                            <li>Bio-mechanical posture</li>
+                            <li>Sleep quality profiling</li>
+                            <li>Body composition</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Iceberg Section -->
+    <section class="iceberg-section">
+        <div class="iceberg-container">
+            <div class="iceberg-content reveal">
+                <h2>Why Past Treatments <em>Failed</em></h2>
+                <p class="iceberg-quote">"Depression is not always a psychiatric condition. Sometimes, it is a symptom of a biological system in distress."</p>
+                
+                <div class="iceberg-lists">
+                    <div class="iceberg-list traditional">
+                        <h4>What Traditional Psychiatry Sees</h4>
+                        <ul>
+                            <li>Depression</li>
+                            <li>Anxiety</li>
+                            <li>Panic</li>
+                            <li>Chronic Fatigue</li>
+                        </ul>
+                    </div>
+                    <div class="iceberg-list audit">
+                        <h4>What the Human Audit Uncovers</h4>
+                        <ul>
+                            <li>Undetected hypothyroidism</li>
+                            <li>Vitamin B12 and folate deficiency</li>
+                            <li>Cortisol dysregulation (HPA axis)</li>
+                            <li>Testosterone deficiency</li>
+                            <li>Inflammatory markers (CRP, IL-6)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="iceberg-visual reveal">
+                <svg class="iceberg-svg" viewBox="0 0 400 500" fill="none">
+                    <!-- Water line -->
+                    <line x1="0" y1="200" x2="400" y2="200" stroke="var(--blue-bio)" stroke-width="1" opacity="0.3"/>
+                    
+                    <!-- Visible tip -->
+                    <path d="M150 200 L170 120 L200 80 L230 120 L250 200 Z" fill="var(--sage-pale)" opacity="0.6" stroke="var(--sage)" stroke-width="1"/>
+                    
+                    <!-- Hidden mass -->
+                    <path d="M100 200 L120 350 L150 450 L200 480 L250 450 L280 350 L300 200 Z" fill="var(--sage-mist)" opacity="0.4" stroke="var(--sage)" stroke-width="1"/>
+                    <path d="M140 200 L160 380 L200 420 L240 380 L260 200" fill="var(--blue-bio)" opacity="0.2"/>
+                    
+                    <!-- Labels -->
+                    <text x="320" y="140" font-family="DM Sans" font-size="12" fill="var(--muted)">Symptoms</text>
+                    <text x="320" y="350" font-family="DM Sans" font-size="12" fill="var(--sage)">Root Causes</text>
+                    
+                    <!-- Connection lines -->
+                    <line x1="250" y1="140" x2="310" y2="140" stroke="var(--muted)" stroke-width="0.5" opacity="0.5"/>
+                    <line x1="280" y1="350" x2="310" y2="350" stroke="var(--sage)" stroke-width="0.5" opacity="0.5"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap-section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Your Journey</span>
+                <h2 class="section-title">Your Roadmap <em>to Healing</em></h2>
+            </div>
+            
+            <div class="roadmap-steps reveal">
+                <div class="roadmap-step">
+                    <div class="step-circle">⊕</div>
+                    <div class="step-number">Step 01</div>
+                    <h3 class="step-title">Comprehensive Assessment</h3>
+                    <p class="step-desc">The full biological, psychological, and lifestyle Human Audit.</p>
+                </div>
+                
+                <div class="roadmap-step">
+                    <div class="step-circle">◉</div>
+                    <div class="step-number">Step 02</div>
+                    <h3 class="step-title">Healing Board Review</h3>
+                    <p class="step-desc">Your GP, psychologist, and nutritionist meet to align on your data.</p>
+                </div>
+                
+                <div class="roadmap-step">
+                    <div class="step-circle">◎</div>
+                    <div class="step-number">Step 03</div>
+                    <h3 class="step-title">Your Integrated Roadmap</h3>
+                    <p class="step-desc">One personalized, phased plan addressing every dimension of your health.</p>
+                </div>
+                
+                <div class="roadmap-step">
+                    <div class="step-circle">↻</div>
+                    <div class="step-number">Step 04</div>
+                    <h3 class="step-title">Ongoing Optimization</h3>
+                    <p class="step-desc">Monthly Healing Board check-ins and quarterly re-assessments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Four Pillars Section -->
+    <section class="pillars-section" id="pillars">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">The Framework</span>
+                <h2 class="section-title">Four Pillars. <em>One You.</em></h2>
+            </div>
+            
+            <div class="pillars-grid reveal">
+                <div class="pillar-card">
+                    <div class="pillar-num">I</div>
+                    <h3 class="pillar-name">Mental Wealth</h3>
+                    <p class="pillar-desc">Mind & emotional health through neuroscience-based therapy.</p>
+                    <ul class="pillar-features">
+                        <li>Treatment-resistant depression</li>
+                        <li>Anxiety & panic recovery</li>
+                        <li>Professional burnout rehab</li>
+                        <li>Trauma integration (C-PTSD)</li>
+                        <li>Holistic ADHD management</li>
+                    </ul>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-num">II</div>
+                    <h3 class="pillar-name">Vitality & Sleep</h3>
+                    <p class="pillar-desc">Energy & body optimization from survival to high-performance.</p>
+                    <ul class="pillar-features">
+                        <li>Personalized gut health plans</li>
+                        <li>Hormone optimization</li>
+                        <li>Ketamine infusion therapy</li>
+                        <li>Sleep apnea management</li>
+                        <li>Chronic fatigue recovery</li>
+                    </ul>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-num">III</div>
+                    <h3 class="pillar-name">Medical Aesthetics</h3>
+                    <p class="pillar-desc">Beauty from the inside out—where wellness meets appearance.</p>
+                    <ul class="pillar-features">
+                        <li>Clinical skin health merging</li>
+                        <li>Advanced skin rejuvenation</li>
+                        <li>Medical-grade facials</li>
+                        <li>Body contouring</li>
+                        <li>Targeted IV drip therapy</li>
+                    </ul>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-num">IV</div>
+                    <h3 class="pillar-name">Holistic Care</h3>
+                    <p class="pillar-desc">The soul & nervous system through evidence-based practices.</p>
+                    <ul class="pillar-features">
+                        <li>Contemplative soul integration</li>
+                        <li>Osteopathy & deep bodywork</li>
+                        <li>Biokinetics & movement</li>
+                        <li>Mindfulness instruction</li>
+                        <li>Somatic therapies for safety</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Healing Board Section -->
+    <section class="board-section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Collaboration</span>
+                <h2 class="section-title">The <em>'Healing Board'</em> Advantage</h2>
+            </div>
+            
+            <div class="board-diagram reveal">
+                <div class="board-orbit"></div>
+                <div class="board-center">
+                    <span>Your Data</span>
+                    <strong>Biological &<br>Psychological</strong>
+                </div>
+                <div class="board-specialist spec-1">Clinical Psychologist</div>
+                <div class="board-specialist spec-2">Aesthetician</div>
+                <div class="board-specialist spec-3">GP</div>
+                <div class="board-specialist spec-4">Nutritionist</div>
+                <div class="board-specialist spec-5">Trauma Therapist</div>
+                <div class="board-specialist spec-6">Endocrinologist</div>
+            </div>
+            
+            <p class="board-text reveal">
+                Your GP, psychologist, and nutritionist meet to align on your data before treatment begins. 
+                You receive a unified, non-contradictory roadmap — not five separate opinions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Environment Section -->
+    <section class="environment-section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Experience</span>
+                <h2 class="section-title">Removing the <em>Friction</em> of Healing</h2>
+            </div>
+            
+            <div class="environment-grid reveal">
+                <div class="environment-card">
+                    <div class="environment-visual">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&auto=format&fit=crop&q=80" alt="Healing coordinator">
+                    </div>
+                    <div class="environment-icon">◉</div>
+                    <h3>The Healing Coordinator</h3>
+                    <p>One dedicated person manages your entire journey. Zero admin, all appointments managed, results explained in plain language.</p>
+                </div>
+                
+                <div class="environment-card">
+                    <div class="environment-visual">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&auto=format&fit=crop&q=80" alt="Biophilic space">
+                    </div>
+                    <div class="environment-icon">❋</div>
+                    <h3>Environment as Medicine</h3>
+                    <p>Biophilic, nervous-system-regulating spaces designed to activate parasympathetic calm the moment you arrive.</p>
+                </div>
+                
+                <div class="environment-card">
+                    <div class="environment-visual">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&auto=format&fit=crop&q=80" alt="Clinical compliance">
+                    </div>
+                    <div class="environment-icon">✓</div>
+                    <h3>HPCSA-Compliant</h3>
+                    <p>Fully aligned with ethical guidelines for Multidisciplinary Group Practices, ensuring absolute clinical safety.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-inner">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h2>Your Complete <em>Life Lift</em> Starts Here.</h2>
+                    <p>Book your Integrated Wellness Assessment (The Human Audit) today. Our team will reach out within 24 hours to schedule your initial consultation.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">contact@markllockwood.com</div>
+                        <div class="contact-item">+27 82 442 4779</div>
+                        <div class="contact-item">markllockwood.com</div>
+                        <div class="contact-item">Cape Town, Knysna & Worldwide</div>
+                    </div>
+                </div>
+                
+                <div class="contact-form reveal">
+                    <div class="form-field">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Your name">
+                    </div>
+                    <div class="form-field">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-field">
+                        <label>Phone</label>
+                        <input type="tel" placeholder="+27 ...">
+                    </div>
+                    <div class="form-field">
+                        <label>What brings you here?</label>
+                        <select>
+                            <option value="" disabled selected>Select your primary concern</option>
+                            <option value="burnout">Burnout & chronic fatigue</option>
+                            <option value="anxiety">Anxiety or depression</option>
+                            <option value="hormonal">Hormonal imbalance</option>
+                            <option value="gut">Gut & digestive health</option>
+                            <option value="skin">Skin & aesthetic concerns</option>
+                            <option value="general">General wellness & optimisation</option>
+                        </select>
+                    </div>
+                    <button class="submit-btn">
+                        <span>Begin Your Journey →</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-brand">Sanctuary Healing Hub</div>
+        <div class="footer-tagline">Healing the whole person — not just the symptoms</div>
+    </footer>
+
+    <script>
+        // Scroll reveal animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
